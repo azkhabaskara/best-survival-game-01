@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — Penjaga Lentera di Pulau Bara</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0e1420; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; background: #14425e; }
+  .sr { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="sr">Lanternfall: game survival. Kumpulkan kayu, batu, dan makanan di siang hari, bangun obor dan dinding, bertahanlah dari gloam di malam hari.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
